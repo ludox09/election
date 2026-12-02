@@ -12,7 +12,6 @@ labels = ["EM", "MLP", "JLM", "EZ", "VP", "YJ", "JL", "FR", "NDA", "AH", "PP","N
 
 rng = np.random.default_rng(42)
 
-# Fixed data (replace with your own)
 #first_round = rng.integers(10, 100, size=N)
 #second_round = rng.integers(10, 100, size=N)
 
@@ -42,7 +41,7 @@ first_round = first_round/1e6
 second_round = second_round/1e6
 
 
-# Editable matrix: initially all zero
+# Unititialize matrix 
 matrix = np.zeros((N, N), dtype=float)
 matrix[0,0] = 100.0
 matrix[1,1] = 100.0
@@ -58,7 +57,7 @@ matrix[5] = [65, 6,0,0,0,0,0,0,0,0,0,0,29]
 
 ROW_MAX = 100.0
 
-# Mouse sensitivity
+# Sensitivity sourie
 pixels_per_value = 4.0  # 4 pixels = 1 unit
 
 
