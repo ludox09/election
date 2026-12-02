@@ -46,6 +46,8 @@ matrix = np.zeros((N, N), dtype=float)
 matrix[0,0] = 100.0
 matrix[1,1] = 100.0
 
+
+# Remplissage comme les sondages d'entre 2 tours. Très grossier
 matrix[2] = [42,17,0,0,0,0,0,0,0,0,0,0,41]
 matrix[3] = [10,73,0,0,0,0,0,0,0,0,0,0,17]
 matrix[4] = [53,28,0,0,0,0,0,0,0,0,0,0,29]
